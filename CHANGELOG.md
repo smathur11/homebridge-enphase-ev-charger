@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.6.7
+
+- Fix duplicate custom characteristics when Homebridge restores cached accessories.
+- Update the locked WebSocket dependency to address an npm audit finding.
+
 ## 0.6.6
 
 - Declare Node.js 26 support.

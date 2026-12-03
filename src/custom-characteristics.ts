@@ -4,8 +4,10 @@ export function registerCustomCharacteristics(api) {
   const { Characteristic, Formats, Perms, Units } = api.hap;
 
   class ChargingPowerWatts extends Characteristic {
+    static readonly UUID = 'C5E00101-6C88-4D39-9A0C-4A0C1D2D0101';
+
     constructor() {
-      super('Charging Power', 'C5E00101-6C88-4D39-9A0C-4A0C1D2D0101');
+      super('Charging Power', ChargingPowerWatts.UUID);
       this.setProps({
         format: Formats.FLOAT,
         unit: Units.WATT,
@@ -19,8 +21,10 @@ export function registerCustomCharacteristics(api) {
   }
 
   class ChargerSessionState extends Characteristic {
+    static readonly UUID = 'C5E00102-6C88-4D39-9A0C-4A0C1D2D0101';
+
     constructor() {
-      super('Charger Session State', 'C5E00102-6C88-4D39-9A0C-4A0C1D2D0101');
+      super('Charger Session State', ChargerSessionState.UUID);
       this.setProps({
         format: Formats.STRING,
         perms: [Perms.PAIRED_READ, Perms.NOTIFY]
